@@ -1,6 +1,6 @@
 {
   "name": "saltcat-color-tokens",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "User-friendly wrapper around saltcat-color-palette for parsing Tailwind-style color tokens with advanced grading and LUT controls.",
   "main": "dist/saltcat-color-tokens.esm.js",
   "scripts": {
