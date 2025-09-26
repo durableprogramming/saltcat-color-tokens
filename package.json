@@ -1,0 +1,43 @@
+{
+  "name": "saltcat-color-tokens",
+  "version": "0.2.0",
+  "description": "User-friendly wrapper around saltcat-color-palette for parsing Tailwind-style color tokens with advanced grading and LUT controls.",
+  "main": "dist/saltcat-color-tokens.esm.js",
+  "scripts": {
+    "build": "./build.sh",
+    "clean": "rm -rf dist/",
+    "dev": "node src/index.js",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest run --coverage",
+    "test:ui": "vitest --ui"
+  },
+  "keywords": [
+    "javascript",
+    "color",
+    "tailwind",
+    "tokens",
+    "grading",
+    "lut"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^1.0.0",
+    "vitest": "^1.0.0"
+  },
+  "dependencies": {
+    "chroma-js": "^2.4.2",
+    "colorjs.io": "^0.5.0",
+    "saltcat-color-palette": "^0.1.1"
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "build.sh"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
